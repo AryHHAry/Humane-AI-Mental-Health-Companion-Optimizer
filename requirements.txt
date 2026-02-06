@@ -1,0 +1,11 @@
+streamlit>=1.40.0
+numpy>=1.26.4
+pandas>=2.2.2
+matplotlib>=3.8.4
+vaderSentiment>=3.3.2
+fpdf2>=2.7.9
+openpyxl>=3.1.2
+PuLP>=2.7.0
+networkx>=3.1
+scikit-learn>=1.4.2
+Pillow>=10.3.0
